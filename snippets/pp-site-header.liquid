@@ -552,8 +552,6 @@
           <span class="pp-ticker__group"{% if i > 1 %} aria-hidden="true"{% endif %}>
             {% if settings.free_delivery_message != blank %}<span class="pp-ticker__item">{{ settings.free_delivery_message | escape }}</span>
             <span class="pp-ticker__dot" aria-hidden="true"></span>{% endif %}
-            <span class="pp-ticker__item">Get $10 off on your first order</span>
-            <span class="pp-ticker__dot" aria-hidden="true"></span>
             <span class="pp-ticker__item">30 day hassle free returns</span>
             <span class="pp-ticker__dot" aria-hidden="true"></span>
           </span>
@@ -1090,89 +1088,7 @@
   </div>
 </header>
 
-<div
-  class="pp-welcome"
-  id="ppWelcomePopup"
-  hidden
-  aria-hidden="true"
-  {% if customer and customer.accepts_marketing %}data-welcome-subscribed="true"{% endif %}
->
-  <div class="pp-welcome__backdrop" data-welcome-close tabindex="-1"></div>
-  <div class="pp-welcome__dialog" role="dialog" aria-modal="true" aria-labelledby="ppWelcomeTitle">
-    <button type="button" class="pp-welcome__close" data-welcome-close aria-label="Close">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
-        <line x1="18" y1="6" x2="6" y2="18"/>
-        <line x1="6" y1="6" x2="18" y2="18"/>
-      </svg>
-    </button>
-
-    <div class="pp-welcome__hero" aria-hidden="true">
-      <svg class="pp-welcome__bloom" viewBox="0 0 280 160" fill="none">
-        <circle cx="42" cy="118" r="46" fill="#e8532a" opacity=".22"/>
-        <circle cx="248" cy="28" r="38" fill="#fff" opacity=".08"/>
-        <path d="M168 148c0-28 18-46 18-70 0 24 20 42 20 70" stroke="#f4b183" stroke-width="3" stroke-linecap="round"/>
-        <path d="M186 92c-16-6-28 4-32 16 12-2 24 6 32 16 2-12 12-26 0-32Z" fill="#f4b183"/>
-        <path d="M186 92c16-6 28 4 32 16-12-2-24 6-32 16-2-12-12-26 0-32Z" fill="#e8532a"/>
-        <rect x="28" y="96" width="52" height="36" rx="6" fill="#fff" opacity=".12"/>
-        <rect x="36" y="104" width="16" height="12" rx="2" fill="#f4b183"/>
-        <rect x="56" y="104" width="16" height="12" rx="2" fill="#f4b183"/>
-      </svg>
-      <p class="pp-welcome__eyebrow">Welcome offer</p>
-      <p class="pp-welcome__brand">Pretty &amp; Practical</p>
-    </div>
-
-    <div class="pp-welcome__offer" data-welcome-offer>
-      <div class="pp-welcome__stamp" aria-hidden="true">
-        <span>$10</span>
-        <small>OFF</small>
-      </div>
-      <h2 id="ppWelcomeTitle">A little something for your first order</h2>
-      <p class="pp-welcome__text">Join the list and get $10 off on your first order.</p>
-      <ul class="pp-welcome__perks">
-        {% if settings.free_delivery_message != blank %}<li>{{ settings.free_delivery_message | escape }}</li>{% endif %}
-        <li>30 day returns</li>
-        <li>Secure checkout with Shop Pay and major cards</li>
-      </ul>
-
-      {% form 'customer', class: 'pp-welcome__form', id: 'ppWelcomeForm' %}
-        <input type="hidden" name="contact[tags]" value="newsletter, first-order-offer">
-        <label class="sr-only" for="ppWelcomeEmail">Email address</label>
-        <input
-          id="ppWelcomeEmail"
-          class="pp-welcome__input"
-          type="email"
-          name="contact[email]"
-          value="{{ form.email }}"
-          autocomplete="email"
-          placeholder="Enter your email"
-          required
-        >
-        <button class="pp-welcome__submit" type="submit">Get my $10 off</button>
-        {% if form.posted_successfully? %}
-          <span data-welcome-posted hidden></span>
-        {% endif %}
-        {% if form.errors %}
-          <p class="pp-welcome__status" role="alert">{{ form.errors.translated_fields.email | capitalize }} {{ form.errors.messages.email }}</p>
-        {% endif %}
-      {% endform %}
-      <p class="pp-welcome__fine">No spam. Unsubscribe anytime.</p>
-      <button type="button" class="pp-welcome__skip" data-welcome-close>No thanks</button>
-    </div>
-
-    <div class="pp-welcome__done" data-welcome-done hidden>
-      <div class="pp-welcome__stamp" aria-hidden="true">
-        <span>$10</span>
-        <small>OFF</small>
-      </div>
-      <h2>You’re on the list</h2>
-      <p class="pp-welcome__text">Thanks for joining. Check your inbox for your first-order offer from Pretty &amp; Practical.</p>
-      <a class="pp-welcome__shop" href="{{ routes.all_products_collection_url }}">Start shopping</a>
-    </div>
-  </div>
-</div>
-
 <script src="{{ 'pp-account-dropdown.js' | asset_url }}" defer="defer"></script>
-<script src="{{ 'pp-welcome-popup.js' | asset_url }}" defer></script>
 <script>
   (function () {
     var bar = document.getElementById('ppAnnouncementTicker');
