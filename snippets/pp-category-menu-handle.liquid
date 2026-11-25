@@ -1,0 +1,24 @@
+{% doc %}
+  Outputs the handle of the store's category menu (departments with nested
+  sub-categories), for sections to look up with linklists[handle].
+
+  Uses the menu picked in the section settings when it exists and has links.
+  A theme upload can bring a saved handle this store doesn't have, so otherwise
+  the first of the usual category menu handles that has links is used.
+
+  @param {linklist} [menu] - Menu picked in the section settings.
+{% enddoc %}
+
+{%- liquid
+  if menu != blank and menu.links.size > 0
+    echo menu.handle
+  else
+    assign pp_menu_handles = 'shop-by-category,category,categories,shop-by-category-1' | split: ','
+    for pp_menu_handle in pp_menu_handles
+      if linklists[pp_menu_handle].links.size > 0
+        echo pp_menu_handle
+        break
+      endif
+    endfor
+  endif
+-%}

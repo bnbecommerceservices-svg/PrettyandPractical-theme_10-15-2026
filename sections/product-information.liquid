@@ -78,7 +78,10 @@
   # Breadcrumb path from the "Shop by category" menu: the department, sub-category and
   # (when the product is in one) third-level collection holding this product. The
   # collection the shopper came from wins when it's in the menu.
-  assign crumb_menu = section.settings.category_menu
+  capture crumb_menu_handle
+    render 'pp-category-menu-handle', menu: section.settings.category_menu
+  endcapture
+  assign crumb_menu = linklists[crumb_menu_handle]
   assign crumb_department = blank
   assign crumb_sub = blank
   assign crumb_leaf = blank

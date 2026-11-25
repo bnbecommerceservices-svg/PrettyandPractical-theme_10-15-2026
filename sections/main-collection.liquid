@@ -2,7 +2,9 @@
 {{ 'pp-judgeme.css' | asset_url | stylesheet_tag }}
 <script src="{{ 'pp-collection-page.js' | asset_url }}" defer></script>
 
+{%- capture pp_category_menu_handle -%}{%- render 'pp-category-menu-handle', menu: section.settings.category_menu -%}{%- endcapture -%}
 {% liquid
+  assign pp_category_menu = linklists[pp_category_menu_handle]
   assign products_per_page = section.settings.products_per_page | default: 16
   assign current_sort = collection.sort_by | default: collection.default_sort_by
   assign clear_url = collection.url
@@ -106,9 +108,9 @@
         fallback_banner: section.settings.fallback_banner,
         banner_height: section.settings.banner_height,
         overlay_color: section.settings.banner_overlay_color,
-        category_menu: section.settings.category_menu
+        category_menu: pp_category_menu
       %}
-      {% render 'pp-collection-subcats', menu: section.settings.category_menu, collection: collection %}
+      {% render 'pp-collection-subcats', menu: pp_category_menu, collection: collection %}
 
       <div
         id="CollectionFiltersForm-{{ section.id }}"
