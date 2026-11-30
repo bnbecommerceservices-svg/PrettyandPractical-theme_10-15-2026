@@ -4,9 +4,12 @@
     text), shown as a few lines with "Read more"; the full text stays in the page
   - "{collection} FAQs": the custom.faqs metafield (a list of FAQ metaobjects
     with question and answer), as an accordion
+  - "Shop related categories": the other categories in the same department of
+    the "Shop by category" menu
   It shows only on the first page without filters, so other views do not repeat it.
 
   @param {collection} collection - The collection.
+  @param {linklist} [menu] - The "Shop by category" menu.
 {% enddoc %}
 
 {%- liquid
@@ -23,9 +26,53 @@
       assign faq_count = faq_count | plus: 1
     endif
   endfor
+
+  # Related categories: the department this collection sits in (or is) in the menu.
+  assign related_owner = blank
+  if menu != blank and menu.links.size > 0
+    for link in menu.links
+      if link.type == 'collection_link' and link.object.handle == collection.handle
+        assign related_owner = link
+        break
+      endif
+      for child in link.links
+        if child.type == 'collection_link' and child.object.handle == collection.handle
+          assign related_owner = link
+          break
+        endif
+        for grandchild in child.links
+          if grandchild.type == 'collection_link' and grandchild.object.handle == collection.handle
+            assign related_owner = link
+            break
+          endif
+        endfor
+        if related_owner != blank
+          break
+        endif
+      endfor
+      if related_owner != blank
+        break
+      endif
+    endfor
+  endif
+
+  capture related_links
+    if related_owner != blank
+      for child in related_owner.links
+        if child.type == 'collection_link'
+          if child.object.handle == collection.handle or child.object.all_products_count == 0
+            continue
+          endif
+        endif
+        assign related_title = child.title | escape
+        echo '<li><a class="pp-collection-seo__chip" href="' | append: child.url | append: '">' | append: related_title | append: '</a></li>'
+      endfor
+    endif
+  endcapture
+  assign related_links = related_links | strip
 -%}
 
-{%- if has_about or faq_count > 0 -%}
+{%- if has_about or faq_count > 0 or related_links != blank -%}
     <section class="pp-collection-seo" aria-label="About {{ collection.title | escape }}">
       <div class="pp-wrap">
         {%- if has_about -%}
@@ -56,6 +103,13 @@
               {%- endfor -%}
             </div>
           </div>
+        {%- endif -%}
+
+        {%- if related_links != blank -%}
+          <nav class="pp-collection-seo__related" aria-label="Related categories">
+            <h2 class="pp-collection-seo__title">Shop related categories</h2>
+            <ul class="pp-collection-seo__chips" role="list">{{ related_links }}</ul>
+          </nav>
         {%- endif -%}
       </div>
     </section>

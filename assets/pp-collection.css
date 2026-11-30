@@ -4134,3 +4134,43 @@ body.is-locked {
     font-size: 15px;
   }
 }
+
+/* Related categories. */
+.pp-collection-template .pp-collection-seo__related {
+  max-width: 860px;
+}
+
+.pp-collection-template .pp-collection-seo__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pp-collection-template .pp-collection-seo__chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 16px;
+  border: 1px solid var(--pp-border);
+  border-radius: var(--pp-radius-pill);
+  background: var(--pp-white);
+  color: var(--pp-text);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color var(--pp-transition), color var(--pp-transition);
+}
+
+.pp-collection-template .pp-collection-seo__chip:hover {
+  border-color: var(--pp-primary);
+  color: var(--pp-primary-dark);
+}
+
+.pp-collection-template .pp-collection-seo__chip:focus-visible {
+  outline: 2px solid var(--pp-primary);
+  outline-offset: 2px;
+  border-radius: 6px;
+}

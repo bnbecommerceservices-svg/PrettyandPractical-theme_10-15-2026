@@ -320,7 +320,7 @@
         </section>
 
         {% if paginate.current_page == 1 and total_active_values == 0 %}
-          {% render 'pp-collection-seo', collection: collection %}
+          {% render 'pp-collection-seo', collection: collection, menu: pp_category_menu %}
         {% endif %}
 
         <div class="pp-overlay" data-overlay aria-hidden="true"></div>
