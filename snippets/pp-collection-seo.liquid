@@ -2,6 +2,8 @@
   SEO content under the products, everything from the store:
   - "About {collection}": the collection metafield custom.seo_content (rich
     text), shown as a few lines with "Read more"; the full text stays in the page
+  - "{collection} FAQs": the custom.faqs metafield (a list of FAQ metaobjects
+    with question and answer), as an accordion
   It shows only on the first page without filters, so other views do not repeat it.
 
   @param {collection} collection - The collection.
@@ -13,9 +15,17 @@
   if seo_content != blank and seo_content.value != blank
     assign has_about = true
   endif
+
+  assign faqs = collection.metafields.custom.faqs.value
+  assign faq_count = 0
+  for faq in faqs
+    if faq.question.value != blank and faq.answer.value != blank
+      assign faq_count = faq_count | plus: 1
+    endif
+  endfor
 -%}
 
-{%- if has_about -%}
+{%- if has_about or faq_count > 0 -%}
     <section class="pp-collection-seo" aria-label="About {{ collection.title | escape }}">
       <div class="pp-wrap">
         {%- if has_about -%}
@@ -27,6 +37,24 @@
             <button type="button" class="pp-readmore" data-pp-clamp-toggle aria-controls="CollectionAbout" aria-expanded="false" hidden>
               <span data-pp-clamp-label>Read more</span>
             </button>
+          </div>
+        {%- endif -%}
+
+        {%- if faq_count > 0 -%}
+          <div class="pp-collection-faq">
+            <h2 class="pp-collection-seo__title">{{ collection.title | escape }} FAQs</h2>
+            <div class="pp-collection-faq__list">
+              {%- for faq in faqs -%}
+                {%- if faq.question.value == blank or faq.answer.value == blank -%}{%- continue -%}{%- endif -%}
+                <details class="pp-collection-faq__item"{% if forloop.first %} open{% endif %}>
+                  <summary class="pp-collection-faq__q">
+                    <h3>{{ faq.question.value | escape }}</h3>
+                    <svg class="pp-collection-faq__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                  </summary>
+                  <div class="pp-collection-faq__a">{{ faq.answer.value | escape | newline_to_br }}</div>
+                </details>
+              {%- endfor -%}
+            </div>
           </div>
         {%- endif -%}
       </div>
