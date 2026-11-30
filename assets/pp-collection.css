@@ -2617,12 +2617,12 @@ body.is-locked {
   margin-bottom: 8px;
 }
 
-/* Fixed shape, so a 2400 x 600 banner shows in full: 4:1, and 2.5:1 on phones
-   (1200 x 480). A spacer sets it, so the banner still grows for long text. */
+/* Fixed shape: 4.5:1 up to 440px tall, and 2.5:1 on phones (1200 x 480). A
+   spacer sets it, so the banner still grows for long text. */
 .pp-collection-hero::before {
   content: '';
   grid-area: 1 / 1;
-  padding-bottom: 25%;
+  padding-bottom: min(22.222%, 440px);
 }
 
 .pp-collection-hero > .pp-collection-hero__overlay {
