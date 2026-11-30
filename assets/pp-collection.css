@@ -4174,3 +4174,8 @@ body.is-locked {
   outline-offset: 2px;
   border-radius: 6px;
 }
+
+/* Space under the SEO headings, over the theme's heading reset. */
+.shopify-section .pp-collection-template .pp-collection-seo .pp-collection-seo__title {
+  margin: 0 0 16px !important;
+}
