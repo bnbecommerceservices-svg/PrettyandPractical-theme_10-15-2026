@@ -106,7 +106,6 @@
       <!-- pp-category-menu setting="{{ section.settings.category_menu.handle | default: section.settings.category_menu }}" found="{{ pp_category_menu_handle }}" direct="{{ linklists['shop-by-category'].links.size }}" links="{{ pp_category_menu.links.size }}" first="{{ pp_category_menu.links.first.title }}|{{ pp_category_menu.links.first.type }}|{{ pp_category_menu.links.first.object.handle }}" here="{{ collection.handle }}" -->
       {% render 'pp-collection-banner',
         collection: collection,
-        fallback_banner: section.settings.fallback_banner,
         banner_height: section.settings.banner_height,
         overlay_color: section.settings.banner_overlay_color,
         category_menu: pp_category_menu
@@ -369,10 +368,8 @@
       "content": "Collection banner"
     },
     {
-      "type": "image_picker",
-      "id": "fallback_banner",
-      "label": "Fallback banner image",
-      "info": "Shown when a collection has no image set. Upload a generic lifestyle or brand banner."
+      "type": "paragraph",
+      "content": "Banner images are set on each collection: Products > Collections > open a collection > Metafields > Banner desktop and Banner mobile."
     },
     {
       "type": "color",

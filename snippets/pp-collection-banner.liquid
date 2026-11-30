@@ -84,12 +84,15 @@
       endif
   endcase
 
-  # The collection's own image, then the fallback banner picked in the theme
-  # editor, then the first product's photo (pet and plant collections use their
-  # stock photo instead).
-  assign banner_img = collection.image
+  # Each collection has its own banners, set on the collection in the admin:
+  # metafields custom.banner_desktop and custom.banner_mobile (image files).
+  # Desktop: that banner, then the collection image, then the first product's
+  # photo (pet and plant collections use their stock photo instead). Phones use
+  # the mobile banner, or the desktop one when it isn't set.
+  assign banner_mobile = collection.metafields.custom.banner_mobile.value
+  assign banner_img = collection.metafields.custom.banner_desktop.value
   if banner_img == blank
-    assign banner_img = fallback_banner
+    assign banner_img = collection.image
   endif
   if banner_img == blank and use_curated == false
     assign banner_img = collection.featured_image
@@ -150,6 +153,14 @@
 
 <section class="pp-collection-hero{{ banner_extra_class }}" aria-labelledby="collection-title" data-collection-banner="{{ banner_handle | escape }}" style="--pp-banner-height: {{ banner_h }}px;">
   <div class="pp-collection-hero__media" aria-hidden="true">
+    <picture>
+    {% if banner_mobile != blank %}
+      <source
+        media="(max-width: 768px)"
+        srcset="{{ banner_mobile | image_url: width: 600 }} 600w, {{ banner_mobile | image_url: width: 900 }} 900w, {{ banner_mobile | image_url: width: 1200 }} 1200w, {{ banner_mobile | image_url: width: 1600 }} 1600w"
+        sizes="100vw"
+      >
+    {% endif %}
     {% if banner_img != blank %}
       {{
         banner_img
@@ -164,6 +175,7 @@
     {% else %}
       <img class="pp-collection-hero__img" src="{{ banner_photo }}" alt="{{ banner_title | escape }}" width="2000" height="700" loading="eager">
     {% endif %}
+    </picture>
   </div>
   <div class="pp-collection-hero__overlay">
     <div class="pp-wrap">
