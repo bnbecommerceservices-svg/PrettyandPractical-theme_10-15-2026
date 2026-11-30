@@ -19,38 +19,39 @@ Freestanding coat racks and hat stands for hallways, entryways and bedrooms. Cho
 
 Paste as rich text: ### lines are Heading 3, and the three links go to your own collections.
 
-### Freestanding coat racks, coat stands and hat stands
+### What is a freestanding coat rack?
 
-A coat rack keeps jackets, hats, scarves and handbags in one easy-to-reach place, instead of on chairs and floors. Whether you call it a coat stand, hat stand or hall tree, the job is the same: tidy storage near the door. Every design in this collection is freestanding, so there is no drilling and no wall fixing. That suits rentals and apartments, and you can move the stand from the hallway to a bedroom or home office whenever you like.
+A freestanding coat rack is an upright stand with hooks, rails or shelves that holds outerwear and accessories without being attached to a wall. It is also called a coat stand, hat stand or coat tree. A hall stand is a wider version that adds shelves for shoes. Because nothing is drilled, every rack in this collection suits a rented home and can move with you from one room to another.
 
-### Which type of coat rack do you need?
+### Which coat rack solves your problem?
 
-- **Tree coat stand:** branch-style hooks at several heights, for coats, hats, scarves and umbrellas in a small space.
-- **Hall stand with shoe rack:** hooks above and shelves below, for coats and shoes in one entryway unit.
-- **Double pole coat rack:** two hanging rails, for jackets and shirts on hangers as well as bags.
-- **Coat stand with shelves:** hooks plus small shelves, for outerwear and everyday items together.
+- **Coats piled on chairs:** a tree stand gives each jacket, hat and scarf its own branch hook, on a 35 x 35 cm base.
+- **Shoes scattered by the front door:** a five-tier hall stand keeps footwear below and coats above, in one unit 25.5 cm deep.
+- **A tight corner or small flat:** the nine-hook gold stand needs only 31.7 x 31.7 cm of floor.
+- **Jackets and shirts that crease:** the double pole rack has two rails, so clothes can stay on hangers.
+- **A little of everything:** the 3-in-1 bamboo rack combines hooks, a hanging bar and a two-tier shoe shelf in a frame 38.2 cm wide.
 
-### Bamboo coat racks
+### How each material looks and works
 
-Bamboo brings a natural, warm look to a hallway or foyer. Our tree-style stand has three tiers of hooks on a 35 x 35 cm base. The 3-in-1 bamboo rack adds a two-tier shoe shelf and a hanging bar in a frame just 38.2 cm wide.
+Bamboo is light in colour and weight, so it brings natural warmth and is easy to reposition. The tree stand weighs about 2.8 kg. Our five-tier hall stands pair bamboo with MDF in a brown finish, and each shelf is rated to 5 kg and each hook to 2.5 kg.
 
-### Entryway coat racks with shoe storage
+Iron gives a slimmer, more decorative frame. Both gold stands have a solid base, one stone and one artificial marble. The nine-hook stand carries 5 kg on each of its top two shelves and 10 kg on the lowest.
 
-For a busy front door, a hall stand keeps coats and shoes together. Our five-tier stands are made from bamboo and MDF, with eight hooks for outerwear, hats and bags. They are 69.5 cm wide and only 25.5 cm deep, so they suit a narrow entryway. Each shelf holds up to 5 kg and each hook up to 2.5 kg.
+### Where a coat rack works best
 
-### Gold coat stands
+In an entryway or foyer, it is the drop point for coats, umbrellas and bags as people come and go. In a bedroom, it holds tomorrow's outfit or clothes worn once. In an office, it gives staff and visitors somewhere to leave a jacket. In a laundry or spare room, it adds hanging space without a built-in wardrobe.
 
-Gold metal adds a decorative touch to a modern entrance. The double pole rack has a stone base with space for shoes or a bag. The nine-hook stand has an artificial marble base, three shelves and the smallest footprint in the range at 31.7 x 31.7 cm.
+### Getting the size right
 
-### How to choose the right size and strength
+Start with the floor, then the height, then the load. Allow for the width of the coats as well as the base, because a full rack spreads wider than an empty one. Racks here stand from 155 cm to 184.5 cm tall. Longer garments need a higher hook and clear space below, while children's jackets and bags are easier to reach lower down.
 
-Measure the floor space and leave room to walk past with coats hanging. Racks here stand from 155 cm to 184.5 cm tall, so compare that with your longest coat. Count what you hang every day, then check the hooks, rails and weight ratings before adding heavy winter coats or full bags.
+### Keeping it steady and tidy
 
-For better stability, place the stand on a flat, level floor, spread the weight evenly and keep heavier items low. Do not let children climb on it.
+A coat stand is most stable on a level floor with weight shared around it and heavy items kept low. Hang coats you wear now and store out-of-season layers elsewhere, so the hooks never overload. Children should not climb or pull on any freestanding rack.
 
-### Complete your entryway
+### Complete the space
 
-Need more hanging space for clothes? See our [clothing racks](/collections/clothing-racks). To add display space above, browse our [wall shelves](/collections/wall-shelves). You will find more ideas in [home storage](/collections/home-storage-and-utilities).
+For full outfits, compare our [clothing racks](/collections/clothing-racks). For keys, plants and small items above, see [wall shelves](/collections/wall-shelves). For the rest of the hallway, browse [home storage](/collections/home-storage-and-utilities).
 
 ## FAQ text (custom.faq_text)
 
