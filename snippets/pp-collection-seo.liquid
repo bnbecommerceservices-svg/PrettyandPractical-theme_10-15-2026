@@ -2,13 +2,14 @@
   SEO content under the products, everything from the store:
   - "About {collection}": the collection metafield custom.seo_content (rich
     text), shown as a few lines with "Read more"; the full text stays in the page
-  - "{collection} FAQs": the custom.faqs metafield (a list of FAQ metaobjects
-    with question and answer), as an accordion
+  - "{collection} FAQs": free text in custom.faq_text (or in custom.faqs when that
+    is a text field), read by pp-collection-faq-text. Otherwise custom.faqs as a
+    list of FAQ metaobjects with question and answer. Shown as an accordion
   - "Shop related categories": the other categories in the same department of
     the "Shop by category" menu
   It shows only on the first page without filters, so other views do not repeat it.
 
-  Also prints FAQPage structured data when the collection has FAQs.
+  Also prints FAQPage structured data for FAQs kept as metaobjects.
 
   @param {collection} collection - The collection.
   @param {linklist} [menu] - The "Shop by category" menu.
@@ -21,7 +22,22 @@
     assign has_about = true
   endif
 
-  assign faqs = collection.metafields.custom.faqs.value
+  assign faq_source = collection.metafields.custom.faq_text
+  if faq_source == blank or faq_source.value == blank
+    assign faq_source = collection.metafields.custom.faqs
+  endif
+  assign faq_text_items = ''
+  if faq_source.type == 'multi_line_text_field' or faq_source.type == 'rich_text_field'
+    capture faq_text_items
+      render 'pp-collection-faq-text', metafield: faq_source
+    endcapture
+    assign faq_text_items = faq_text_items | strip
+  endif
+
+  assign faqs = blank
+  if faq_text_items == blank
+    assign faqs = collection.metafields.custom.faqs.value
+  endif
   assign faq_count = 0
   for faq in faqs
     if faq.question.value != blank and faq.answer.value != blank
@@ -74,7 +90,7 @@
   assign related_links = related_links | strip
 -%}
 
-{%- if has_about or faq_count > 0 or related_links != blank -%}
+{%- if has_about or faq_text_items != blank or faq_count > 0 or related_links != blank -%}
     <section class="pp-collection-seo" aria-label="About {{ collection.title | escape }}">
       <div class="pp-wrap">
         {%- if has_about -%}
@@ -89,10 +105,11 @@
           </div>
         {%- endif -%}
 
-        {%- if faq_count > 0 -%}
+        {%- if faq_text_items != blank or faq_count > 0 -%}
           <div class="pp-collection-faq">
             <h2 class="pp-collection-seo__title">{{ collection.title | escape }} FAQs</h2>
             <div class="pp-collection-faq__list">
+              {{ faq_text_items }}
               {%- for faq in faqs -%}
                 {%- if faq.question.value == blank or faq.answer.value == blank -%}{%- continue -%}{%- endif -%}
                 <details class="pp-collection-faq__item"{% if forloop.first %} open{% endif %}>

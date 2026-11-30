@@ -1,0 +1,68 @@
+{% doc %}
+  Collection FAQs written as free text, in the same format as product FAQs. A
+  question is a line ending with "?" or starting with "Q:"; the lines after it
+  (with or without "A:") are its answer. Start an answer line that ends with
+  "?" with "A:". Questions without an answer are skipped.
+
+  @param {object} metafield - Multi-line text or rich text metafield.
+{% enddoc %}
+
+{%- liquid
+  if metafield.type == 'rich_text_field'
+    assign faq_raw = metafield | metafield_tag
+  else
+    assign faq_raw = metafield.value | escape | newline_to_br
+  endif
+  # The trailing "Q:" sentinel flushes the last question inside the loop.
+  assign faq_lines = faq_raw | replace: '&nbsp;', ' ' | replace: '<br />', '|||' | replace: '<br/>', '|||' | replace: '<br>', '|||' | replace: '</p>', '|||' | replace: '</li>', '|||' | replace: '</h2>', '|||' | replace: '</h3>', '|||' | replace: '</h4>', '|||' | append: '|||Q:' | strip_html | split: '|||'
+  assign faq_question = ''
+  assign faq_answer_html = ''
+  assign faq_shown = 0
+-%}
+{%- for faq_line in faq_lines -%}
+  {%- liquid
+    assign faq_text = faq_line | strip
+    if faq_text == blank
+      continue
+    endif
+    assign faq_prefix = faq_text | slice: 0, 2 | downcase
+    assign faq_last_char = faq_text | slice: -1
+    assign is_question = false
+    if faq_prefix == 'q:'
+      assign is_question = true
+    elsif faq_prefix != 'a:' and faq_last_char == '?'
+      assign is_question = true
+    endif
+  -%}
+  {%- if is_question -%}
+    {%- if faq_question != blank and faq_answer_html != blank -%}
+      <details class="pp-collection-faq__item"{% if faq_shown == 0 %} open{% endif %}>
+        <summary class="pp-collection-faq__q">
+          <h3>{{ faq_question | escape_once }}</h3>
+          <svg class="pp-collection-faq__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </summary>
+        <div class="pp-collection-faq__a">{{ faq_answer_html }}</div>
+      </details>
+      {%- assign faq_shown = faq_shown | plus: 1 -%}
+    {%- endif -%}
+    {%- liquid
+      if faq_prefix == 'q:'
+        assign faq_question = faq_text | slice: 2, faq_text.size | strip
+      else
+        assign faq_question = faq_text
+      endif
+      assign faq_answer_html = ''
+    -%}
+  {%- elsif faq_question != blank -%}
+    {%- liquid
+      if faq_prefix == 'a:'
+        assign faq_answer_text = faq_text | slice: 2, faq_text.size | strip | escape_once
+      else
+        assign faq_answer_text = faq_text | escape_once
+      endif
+      if faq_answer_text != blank
+        assign faq_answer_html = faq_answer_html | append: '<p>' | append: faq_answer_text | append: '</p>'
+      endif
+    -%}
+  {%- endif -%}
+{%- endfor -%}

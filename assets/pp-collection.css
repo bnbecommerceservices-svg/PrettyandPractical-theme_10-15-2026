@@ -4179,3 +4179,11 @@ body.is-locked {
 .shopify-section .pp-collection-template .pp-collection-seo .pp-collection-seo__title {
   margin: 0 0 16px !important;
 }
+
+.pp-collection-template .pp-collection-faq__a p {
+  margin: 0 0 8px;
+}
+
+.pp-collection-template .pp-collection-faq__a p:last-child {
+  margin-bottom: 0;
+}
