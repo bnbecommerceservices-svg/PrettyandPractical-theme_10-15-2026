@@ -81,6 +81,7 @@
   capture crumb_menu_handle
     render 'pp-category-menu-handle', menu: section.settings.category_menu
   endcapture
+  assign crumb_menu_handle = crumb_menu_handle | strip
   assign crumb_menu = linklists[crumb_menu_handle]
   assign crumb_department = blank
   assign crumb_sub = blank

@@ -212,6 +212,7 @@
     capture cat_menu_handle
       render 'pp-category-menu-handle', menu: section.settings.category_menu
     endcapture
+    assign cat_menu_handle = cat_menu_handle | strip
     assign cat_menu = linklists[cat_menu_handle]
     assign cat_links = blank
     if cat_menu != blank

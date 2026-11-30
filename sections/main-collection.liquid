@@ -4,6 +4,7 @@
 
 {%- capture pp_category_menu_handle -%}{%- render 'pp-category-menu-handle', menu: section.settings.category_menu -%}{%- endcapture -%}
 {% liquid
+  assign pp_category_menu_handle = pp_category_menu_handle | strip
   assign pp_category_menu = linklists[pp_category_menu_handle]
   assign products_per_page = section.settings.products_per_page | default: 16
   assign current_sort = collection.sort_by | default: collection.default_sort_by
