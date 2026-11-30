@@ -2702,13 +2702,29 @@ body.is-locked {
     align-items: stretch;
   }
 
-  .pp-collection-hero .pp-collection-hero__overlay {
+  /* Breadcrumb at the top, title and text at the bottom, the image between. */
+  .pp-collection-template .pp-collection-hero .pp-collection-hero__overlay {
     height: auto;
+    align-items: stretch;
+    padding: 12px 0 14px;
+    background: linear-gradient(180deg, rgba(17, 24, 39, 0.5) 0%, rgba(17, 24, 39, 0.2) 32%, rgba(17, 24, 39, 0.82) 100%);
   }
 
-  .pp-collection-hero .pp-collection-hero__overlay > .pp-wrap {
+  .pp-collection-template .pp-collection-hero .pp-collection-hero__overlay > .pp-wrap {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
     width: 100%;
     min-width: 0;
+  }
+
+  .shopify-section .pp-collection-template .pp-collection-hero .pp-collection-title {
+    margin: 0 0 2px;
+  }
+
+  .pp-collection-hero .pp-collection-hero__count {
+    margin-top: 4px;
   }
 
   /* The breadcrumb and title already say where the shopper is. */
