@@ -17,51 +17,60 @@ Freestanding coat racks and hat stands for hallways, entryways and bedrooms. Cho
 
 ## SEO content (custom.seo_content)
 
-Paste as rich text: ### lines are Heading 3, and the three links go to your own collections.
+Paste as rich text: the #### lines below are Heading 2 in Shopify, and the links go to your own collections.
 
-### Why coat storage matters in an entryway
+#### Types and Styles: What's in Our Range and How It Compares
 
-The entryway is where outdoor items come inside. Coats, hats, scarves, umbrellas, bags and shoes all arrive at once, and without a set place they end up on chairs, doors and floors. Good coat storage gives each item a home within reach of the door, lets damp layers air out and keeps the walkway clear.
+Every design in our range is freestanding, so it stands on its own base and can move between rooms. Here is how the main types compare.
 
-### The main types of coat storage
+- **Freestanding coat stand:** a central upright holds hooks at several heights, so one small base serves a whole household. Our bamboo tree stand has three tiers of branch hooks on a 35 x 35 cm base.
+- **Coat stand with shelves:** hooks above and shelves below keep a hat, handbag and gloves together. Our gold nine-hook stand has three shelves and the smallest base we sell, at 31.7 x 31.7 cm.
+- **Hall stand with shoe storage:** tiered shelves hold footwear under the coats, so one piece tidies both. Our five-tier bamboo and MDF stands combine eight hooks with five shelves. The 3-in-1 bamboo rack is a smaller option, with three hooks, a hanging bar and two shoe tiers.
+- **Double pole rack:** two rails take clothes hangers, so jackets and shirts keep their shape. Ours has a gold frame and a stone base.
+- **Hallway tree with bench:** a seat makes it easier to put shoes on, but the unit needs more depth. We don't currently stock one.
+- **Wall-mounted rack:** a fixed rail leaves the floor clear, which suits very narrow halls, but it needs drilling. Not part of this range.
+- **Over-door hooks:** a bracket hangs over the door for light items, with no tools needed. It can affect how the door closes. Not part of this range.
 
-Freestanding stands rest on the floor and can be moved. Wall-mounted racks and peg rails save floor space but need fixings in the wall. Over-door hooks suit light items. A hall tree or hall stand joins hooks with shelves, and some designs add a bench or mirror. Every piece in this collection is freestanding, in four forms: tree stands, hall stands with shoe shelves, double pole racks and stands with small shelves.
+#### Choosing the Right Material and Finish
 
-### How a coat stand is built
+- **Bamboo** is light with a visible grain, so it is easy to move and softens a modern or coastal room. Our tree stand weighs about 2.8 kg.
+- **Bamboo with MDF** pairs a natural frame with smooth, flat shelves that wipe clean. Keep MDF dry, because standing water can make it swell.
+- **Solid timber or oak** is dense and can often be sanded and refinished, so it suits a long-term piece. It usually costs more and weighs more than bamboo.
+- **Matte black steel** has a slim, strong profile that suits industrial and contemporary homes. Choose a powder-coated finish and touch up chips, as exposed steel can rust.
+- **Gold-finish iron** adds warm contrast to white walls and timber floors. Both of our gold stands use an iron frame.
+- **Marble, stone or artificial marble bases** put weight at floor level, so the stand resists tipping. Ours come in stone or artificial marble.
 
-A stand has an upright, a base, and something to hang from. Branch hooks and pegs suit loops, hats, scarves and bag straps. A rail takes hangers, which helps jackets and shirts keep their shoulder shape. Tiers spread items over several heights so they do not bunch together, and shelves add room for shoes, baskets or gloves.
+#### Sizing, Placement and Weight Capacity Guide
 
-The base does the balancing. A wider footprint makes a stand harder to tip, and a dense base such as stone lowers its centre of gravity. Floor pads improve grip and protect the surface beneath.
+**Narrow hallways:** depth matters more than width. In a hall one metre wide, our 25.5 cm deep hall stand leaves about 74 cm before coats are added, and coats hang wider than the base. Tape the footprint on the floor and walk past it before you buy.
 
-### Bamboo, MDF, iron and stone
+**Entryways:** a corner position protects the walkway and lets the front door open fully. Corner space favours a square base, such as our 31.7 cm or 35 cm stands.
 
-Bamboo is a fast-growing grass that is light and firm, with a visible natural grain. It suits coastal, Scandinavian and Japandi interiors. MDF is an engineered board with a smooth, even surface, often used for shelves. It should be kept dry, because moisture can make it swell. Iron allows slim frames and fine hooks, and a gold finish adds contrast to timber floors or white walls. Stone and artificial marble add weight low down.
+**Hanging space:** an adult clothes hanger is roughly 40 to 45 cm wide, so allow that much clearance around a rail.
 
-In our range, the tree stand and 3-in-1 rack are bamboo, the five-tier hall stands combine bamboo with MDF, and the gold racks pair iron with a stone or artificial marble base.
+**Height:** our racks range from 155 cm to 184.5 cm. Taller stands give long coats more drop, while lower hooks help children reach school jackets and hats.
 
-### Size, clearance and capacity
+**Weight:** ratings apply to each hook or shelf, not the whole stand. Our five-tier stands hold up to 2.5 kg per hook and 5 kg per shelf. The gold nine-hook stand holds 5 kg on each of its top two shelves and 10 kg on the lowest. A heavy wool coat can weigh around 2 kg, more when wet, and a packed bag often exceeds a hook rating, so put bags on a shelf.
 
-Measure three things: the floor area, the height and the space around the stand. An adult clothes hanger is roughly 40 to 45 cm wide, so a loaded rack takes up more room than its base. Leave space for the front door to swing open and for people to pass. For long coats, look at the drop from hook to floor or shelf.
+#### Rental-Friendly and Installation Tips
 
-Capacity is rated per hook, rail or shelf, so check each figure. A wet winter coat or full backpack weighs far more than a light jacket. Our stands range from 155 cm to 184.5 cm tall and from 31.7 cm to 69.5 cm wide. The hall stands are rated to 2.5 kg per hook and 5 kg per shelf.
+**No-drill freestanding stands** leave the wall untouched, so they suit renters and can move house with you. All of ours need assembly, and instructions are included. Build on a soft surface, tighten every joint, then stand the rack on a level floor and share the load around all sides. Keep children from climbing on it.
 
-### Setting up an organised entry
+**Wall mounting on plasterboard** is strongest when screws go into timber studs, commonly 450 or 600 mm apart. Where there is no stud, use hollow-wall anchors rated above your total load.
 
-Keep only the current season on the rack and store other layers in a wardrobe. Place everyday items at eye level, children's jackets lower down, and shoes by the door with the heaviest pairs on the bottom shelf. Give each person a hook or tier. A mat below catches water and grit, and a basket can hold gloves, leads or hats.
+**Wall mounting on brick** needs a masonry bit and masonry anchors. Drill into solid brick where you can, as mortar can crumble.
 
-### Rooms beyond the hallway
+Check for cables and pipes before drilling anywhere. Renters should read the lease and get written permission first, because rules differ between states and territories.
 
-In a bedroom, a stand holds tomorrow's outfit, a robe or clothes worn once. In a home office, studio or reception, it takes jackets and bags. In a guest room it adds hanging space without a wardrobe, and in a rental or apartment it moves with you because nothing is drilled.
+#### Which Coat Rack Should You Choose?
 
-### Assembly, stability and care
+- **Smallest floor area:** gold nine-hook stand, 31.7 x 31.7 cm.
+- **Shoes and coats together:** five-tier hall stand, with five shelves and eight hooks.
+- **Compact all-rounder:** 3-in-1 bamboo rack, 38.2 x 30 x 155 cm.
+- **Lightest to move:** bamboo tree stand, about 2.8 kg.
+- **Clothes on hangers:** double pole gold rack, 171 cm tall.
 
-Most stands arrive flat and are joined with screws. Build on a soft, level surface, tighten joints evenly and check them again after a few weeks of use. Stand the rack on flat flooring, share the load around every side and keep children from climbing or pulling on it.
-
-Wipe bamboo and metal with a soft, slightly damp cloth, then dry them. Avoid harsh cleaners, standing water and long spells in direct sun.
-
-### Related storage
-
-A coat rack handles daily outerwear. For full outfits, see [clothing racks](/collections/clothing-racks). For keys, plants and small items, add [wall shelves](/collections/wall-shelves). For everything else, explore [home storage](/collections/home-storage-and-utilities).
+Need a full rail for clothes? Compare our [clothing racks](/collections/clothing-racks). Want display space above? See our [wall shelves](/collections/wall-shelves).
 
 ## FAQ text (custom.faq_text)
 
