@@ -1,0 +1,34 @@
+{% doc %}
+  SEO content under the products, everything from the store:
+  - "About {collection}": the collection metafield custom.seo_content (rich
+    text), shown as a few lines with "Read more"; the full text stays in the page
+  It shows only on the first page without filters, so other views do not repeat it.
+
+  @param {collection} collection - The collection.
+{% enddoc %}
+
+{%- liquid
+  assign seo_content = collection.metafields.custom.seo_content
+  assign has_about = false
+  if seo_content != blank and seo_content.value != blank
+    assign has_about = true
+  endif
+-%}
+
+{%- if has_about -%}
+    <section class="pp-collection-seo" aria-label="About {{ collection.title | escape }}">
+      <div class="pp-wrap">
+        {%- if has_about -%}
+          <div class="pp-collection-seo__about" data-pp-clamp>
+            <h2 class="pp-collection-seo__title">About {{ collection.title | escape }}</h2>
+            <div class="pp-collection-seo__body rte" id="CollectionAbout" data-pp-clamp-body>
+              {{ seo_content | metafield_tag }}
+            </div>
+            <button type="button" class="pp-readmore" data-pp-clamp-toggle aria-controls="CollectionAbout" aria-expanded="false" hidden>
+              <span data-pp-clamp-label>Read more</span>
+            </button>
+          </div>
+        {%- endif -%}
+      </div>
+    </section>
+{%- endif -%}
