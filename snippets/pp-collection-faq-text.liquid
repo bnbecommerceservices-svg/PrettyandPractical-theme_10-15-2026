@@ -4,6 +4,9 @@
   (with or without "A:") are its answer. Start an answer line that ends with
   "?" with "A:". Questions without an answer are skipped.
 
+  Answers can link to pages on this store: rich text links, or
+  [link text](/collections/handle) typed in either kind of field.
+
   @param {object} metafield - Multi-line text or rich text metafield.
 {% enddoc %}
 
@@ -14,7 +17,7 @@
     assign faq_raw = metafield.value | escape | newline_to_br
   endif
   # The trailing "Q:" sentinel flushes the last question inside the loop.
-  assign faq_lines = faq_raw | replace: '&nbsp;', ' ' | replace: '<br />', '|||' | replace: '<br/>', '|||' | replace: '<br>', '|||' | replace: '</p>', '|||' | replace: '</li>', '|||' | replace: '</h2>', '|||' | replace: '</h3>', '|||' | replace: '</h4>', '|||' | append: '|||Q:' | strip_html | split: '|||'
+  assign faq_lines = faq_raw | replace: '&nbsp;', ' ' | replace: '<br />', '|||' | replace: '<br/>', '|||' | replace: '<br>', '|||' | replace: '</p>', '|||' | replace: '</li>', '|||' | replace: '</h2>', '|||' | replace: '</h3>', '|||' | replace: '</h4>', '|||' | append: '|||Q:' | replace: '<a ', '¦¦a ' | replace: '</a>', '¦¦/a¦¦' | strip_html | split: '|||'
   assign faq_question = ''
   assign faq_answer_html = ''
   assign faq_shown = 0
@@ -26,7 +29,7 @@
       continue
     endif
     assign faq_prefix = faq_text | slice: 0, 2 | downcase
-    assign faq_last_char = faq_text | slice: -1
+    assign faq_last_char = faq_text | remove: '¦¦/a¦¦' | strip | slice: -1
     assign is_question = false
     if faq_prefix == 'q:'
       assign is_question = true
@@ -38,7 +41,7 @@
     {%- if faq_question != blank and faq_answer_html != blank -%}
       <details class="pp-collection-faq__item"{% if faq_shown == 0 %} open{% endif %}>
         <summary class="pp-collection-faq__q">
-          <h3>{{ faq_question | escape_once }}</h3>
+          <h3>{{ faq_question | replace: '¦¦a ', '<a ' | replace: '¦¦/a¦¦', '</a>' | strip_html | escape_once }}</h3>
           <svg class="pp-collection-faq__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
         </summary>
         <div class="pp-collection-faq__a">{{ faq_answer_html }}</div>
@@ -56,10 +59,33 @@
   {%- elsif faq_question != blank -%}
     {%- liquid
       if faq_prefix == 'a:'
-        assign faq_answer_text = faq_text | slice: 2, faq_text.size | strip | escape_once
+        assign faq_answer_text = faq_text | slice: 2, faq_text.size | strip
       else
-        assign faq_answer_text = faq_text | escape_once
+        assign faq_answer_text = faq_text
       endif
+      # Both kinds of field are escaped by now. Turn [text](/path) into a link.
+      if faq_answer_text contains ']('
+        assign link_parts = faq_answer_text | split: '['
+        assign faq_answer_text = ''
+        for link_part in link_parts
+          if forloop.first
+            assign faq_answer_text = link_part
+            continue
+          endif
+          assign link_label = link_part | split: '](' | first
+          assign link_rest = link_part | remove_first: link_label | remove_first: ']('
+          assign link_url = link_rest | split: ')' | first
+          assign link_start = link_url | slice: 0, 2
+          assign link_first_char = link_url | slice: 0, 1
+          if link_part contains '](' and link_first_char == '/' and link_start != '//'
+            assign link_tail = link_rest | remove_first: link_url | remove_first: ')'
+            assign faq_answer_text = faq_answer_text | append: '<a href="' | append: link_url | append: '">' | append: link_label | append: '</a>' | append: link_tail
+          else
+            assign faq_answer_text = faq_answer_text | append: '[' | append: link_part
+          endif
+        endfor
+      endif
+      assign faq_answer_text = faq_answer_text | replace: '¦¦a ', '<a ' | replace: '¦¦/a¦¦', '</a>'
       if faq_answer_text != blank
         assign faq_answer_html = faq_answer_html | append: '<p>' | append: faq_answer_text | append: '</p>'
       endif
