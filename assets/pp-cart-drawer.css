@@ -1338,3 +1338,30 @@ cart-drawer-component > #jdgm-cart-drawer-widget {
     -webkit-line-clamp: none;
   }
 }
+
+/* Tablets: product rows as compact as on phones, so full names still fit. */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .pp-cart-drawer__dialog .pp-cart-body {
+    padding-inline: 16px;
+  }
+
+  .pp-cart-drawer__dialog .pp-line-item {
+    grid-template-columns: 76px minmax(0, 1fr) auto;
+    gap: 12px;
+    padding: 12px 0;
+  }
+
+  .pp-cart-drawer__dialog .pp-li-img-wrap {
+    width: 76px;
+    height: 76px;
+    padding: 6px;
+  }
+
+  .pp-cart-drawer__dialog .pp-li-title {
+    font-size: 13px;
+  }
+
+  .pp-cart-drawer__dialog .pp-li-price {
+    font-size: 15px;
+  }
+}
