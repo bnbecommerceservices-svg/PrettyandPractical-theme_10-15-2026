@@ -8,6 +8,8 @@
     the "Shop by category" menu
   It shows only on the first page without filters, so other views do not repeat it.
 
+  Also prints FAQPage structured data when the collection has FAQs.
+
   @param {collection} collection - The collection.
   @param {linklist} [menu] - The "Shop by category" menu.
 {% enddoc %}
@@ -113,4 +115,22 @@
         {%- endif -%}
       </div>
     </section>
+{%- endif -%}
+
+{%- if faq_count > 0 -%}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {%- assign faq_shown = 0 -%}
+        {%- for faq in faqs -%}
+          {%- if faq.question.value == blank or faq.answer.value == blank -%}{%- continue -%}{%- endif -%}
+          {%- if faq_shown > 0 %},{% endif -%}
+          {%- assign faq_shown = faq_shown | plus: 1 -%}
+          {"@type": "Question", "name": {{ faq.question.value | json }}, "acceptedAnswer": {"@type": "Answer", "text": {{ faq.answer.value | json }}}}
+        {%- endfor -%}
+      ]
+    }
+  </script>
 {%- endif -%}
