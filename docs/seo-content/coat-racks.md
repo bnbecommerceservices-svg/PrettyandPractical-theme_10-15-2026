@@ -19,9 +19,11 @@ A coat rack is a stand with hooks, rails or shelves that keeps coats, hats, bags
 
 Paste as rich text: the #### lines below are Heading 2 in Shopify, and the links go to your own collections.
 
+A coat rack is a freestanding or wall-mounted piece with hooks, rails or shelves for coats, hats, bags and sometimes shoes. The best one depends on floor space, what you hang and whether you can drill. Every design in our range is freestanding, in bamboo or gold-finish iron, and stands 155 to 184.5 cm tall.
+
 #### Types and Styles: What's in Our Range and How It Compares
 
-The main types of coat rack are freestanding stands, hall stands with shoe storage, hallway trees with benches, wall-mounted racks and over-door hooks. Every design in our range is freestanding, so it stands on its own base and can move between rooms.
+The main types of coat rack are freestanding stands, hall stands with shoe storage, hallway trees with benches, wall-mounted racks and over-door hooks.
 
 - **Freestanding coat stand:** a central upright holds hooks at several heights, so one small base serves a whole household. Our bamboo tree stand has three tiers of branch hooks on a 35 x 35 cm base.
 - **Coat stand with shelves:** hooks above and shelves below keep a hat, handbag and gloves together. Our gold nine-hook stand has three shelves and the smallest base we sell, at 31.7 x 31.7 cm.
@@ -35,11 +37,11 @@ The main types of coat rack are freestanding stands, hall stands with shoe stora
 
 The right coat rack material depends on weight, upkeep and style: bamboo is light, solid timber can be refinished, steel and iron allow slim frames, and stone or marble bases add stability.
 
-- **Bamboo** is light with a visible grain, so it is easy to move and softens a modern or coastal room. Our tree stand weighs about 2.8 kg.
+- **Bamboo** is light with a visible grain, so it is easy to move and softens a modern or coastal room.
 - **Bamboo with MDF** pairs a natural frame with smooth, flat shelves that wipe clean. Keep MDF dry, because standing water can make it swell.
 - **Solid timber or oak** is dense and can often be sanded and refinished, so it suits a long-term piece. It usually costs more and weighs more than bamboo.
 - **Matte black steel** has a slim, strong profile that suits industrial and contemporary homes. Choose a powder-coated finish and touch up chips, as exposed steel can rust.
-- **Gold-finish iron** adds warm contrast to white walls and timber floors. Both of our gold stands use an iron frame.
+- **Gold-finish iron** adds warm contrast to white walls and timber floors.
 - **Marble, stone or artificial marble bases** put weight at floor level, so the stand resists tipping. Ours come in stone or artificial marble.
 
 #### Sizing, Placement and Weight Capacity Guide
@@ -72,8 +74,6 @@ Check for cables and pipes before drilling anywhere. Renters should read the lea
 
 In our range, the gold nine-hook stand is best for small floor areas, and the five-tier hall stand is best for storing shoes with coats.
 
-- **Smallest floor area:** gold nine-hook stand, 31.7 x 31.7 cm.
-- **Shoes and coats together:** five-tier hall stand, with five shelves and eight hooks.
 - **Compact all-rounder:** 3-in-1 bamboo rack, 38.2 x 30 x 155 cm.
 - **Clothes on hangers:** double pole gold rack, 171 cm tall.
 
