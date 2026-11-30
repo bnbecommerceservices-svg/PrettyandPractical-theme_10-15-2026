@@ -103,6 +103,7 @@
     data-clear-url="{{ clear_url }}"
   >
     <main id="main">
+      <!-- pp-category-menu setting="{{ section.settings.category_menu.handle | default: section.settings.category_menu }}" found="{{ pp_category_menu_handle }}" direct="{{ linklists['shop-by-category'].links.size }}" links="{{ pp_category_menu.links.size }}" first="{{ pp_category_menu.links.first.title }}|{{ pp_category_menu.links.first.type }}|{{ pp_category_menu.links.first.object.handle }}" here="{{ collection.handle }}" -->
       {% render 'pp-collection-banner',
         collection: collection,
         fallback_banner: section.settings.fallback_banner,
