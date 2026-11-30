@@ -85,19 +85,19 @@ What is the best coat rack for a small hallway?
 The best coat rack for a small hallway is a freestanding stand with a compact base, about 30 to 40 cm wide. The [gold nine-hook stand](/products/gold-marble-base-coat-rack-9-hook-freestanding) has the smallest base in our range at 31.7 x 31.7 cm. The [bamboo tree stand](/products/bamboo-coat-rack-freestanding-3-tier-tree-stand) needs 35 x 35 cm.
 
 Which coat racks are suitable for renters?
-Freestanding coat racks suit renters because they need no drilling or wall fixings. Every stand in this collection is freestanding, including the [3-in-1 bamboo rack](/products/bamboo-coat-rack-with-shoe-shelf-3-in-1), so it can move house with you.
+Freestanding coat racks suit renters because they need no drilling or wall fixings. Every stand in this collection is freestanding, including the 3-in-1 bamboo rack, so it can move house with you.
 
 Which coat racks have shoe storage?
 Coat racks with shoe storage combine hooks above with open shelves below. Our [five-tier bamboo hall stand](/products/bamboo-entryway-coat-rack-with-shoe-storage-5-tier-hall-stand) has five shelves and eight hooks, and the [3-in-1 bamboo rack](/products/bamboo-coat-rack-with-shoe-shelf-3-in-1) has two shoe tiers.
 
 How much weight can a coat rack hold?
-A coat rack's weight limit depends on the model and is usually set per hook or shelf. The [five-tier hall stand](/products/bamboo-entryway-coat-rack-with-shoe-storage-5-tier-hall-stand) holds up to 2.5 kg per hook and 5 kg per shelf. The [gold nine-hook stand](/products/gold-marble-base-coat-rack-9-hook-freestanding) holds 5 kg on each of its top two shelves and 10 kg on the bottom shelf.
+A coat rack's weight limit depends on the model and is usually set per hook or shelf. The five-tier hall stand holds up to 2.5 kg per hook and 5 kg per shelf. The gold nine-hook stand holds 5 kg on each of its top two shelves and 10 kg on the bottom shelf.
 
 Which coat rack is best for long or heavy coats?
 The best coat rack for long or heavy coats has a high hanging point, clear space below it and a weight rating above your load. The [gold double pole rack](/products/gold-freestanding-coat-rack-double-pole-marble-base) is 171 cm tall with two hanging rails and a stone base. Check its ratings before hanging heavy items, or compare our [clothing racks](/collections/clothing-racks).
 
 How do you stop a freestanding coat rack from tipping over?
-To stop a freestanding coat rack from tipping, stand it on a level floor, spread the load evenly and keep heavy items low. A solid base also helps, such as the artificial marble base on the [gold nine-hook stand](/products/gold-marble-base-coat-rack-9-hook-freestanding). Do not let children climb on it.
+To stop a freestanding coat rack from tipping, stand it on a level floor, spread the load evenly and keep heavy items low. A solid base also helps, such as the artificial marble base on the gold nine-hook stand. Do not let children climb on it.
 
 Do coat racks need assembly?
-Yes, every coat rack in this collection needs assembly, and instructions are included. The [3-in-1 bamboo rack](/products/bamboo-coat-rack-with-shoe-shelf-3-in-1) comes with all the tools, while the [bamboo tree stand](/products/bamboo-coat-rack-freestanding-3-tier-tree-stand) needs a screwdriver.
+Yes, every coat rack in this collection needs assembly, and instructions are included. The 3-in-1 bamboo rack comes with all the tools, while the bamboo tree stand needs a screwdriver.
