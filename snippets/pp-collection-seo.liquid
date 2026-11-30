@@ -1,0 +1,18 @@
+{% doc %}
+  SEO copy under the collection's products, from the collection metafield
+  custom.seo_content (rich text: headings, paragraphs, lists and links).
+  Each collection has its own; nothing shows when it is empty.
+
+  @param {collection} collection - The collection being shown.
+{% enddoc %}
+
+{%- assign seo_content = collection.metafields.custom.seo_content -%}
+{%- if seo_content != blank and seo_content.value != blank -%}
+  <section class="pp-collection-seo" aria-label="About {{ collection.title | escape }}">
+    <div class="pp-wrap">
+      <div class="pp-collection-seo__body">
+        {{ seo_content | metafield_tag }}
+      </div>
+    </div>
+  </section>
+{%- endif -%}
