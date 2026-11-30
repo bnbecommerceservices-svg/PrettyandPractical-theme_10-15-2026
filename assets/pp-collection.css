@@ -2715,23 +2715,26 @@ body.is-locked {
     object-position: 100% 65%;
   }
 
-  /* Breadcrumb at the top, title and text at the bottom, the image between. */
+  /* Breadcrumb, title and text sit together as one group. */
   .pp-collection-template .pp-collection-hero .pp-collection-hero__overlay {
     height: auto;
     align-items: stretch;
-    padding: 12px 0 14px;
-    background:
-      linear-gradient(90deg, rgba(17, 24, 39, 0.45) 0%, rgba(17, 24, 39, 0) 60%),
-      linear-gradient(180deg, rgba(17, 24, 39, 0.4) 0%, rgba(17, 24, 39, 0.1) 40%, rgba(17, 24, 39, 0.78) 100%);
+    padding: 12px 0;
+    background: linear-gradient(90deg, rgba(17, 24, 39, 0.78) 0%, rgba(17, 24, 39, 0.5) 55%, rgba(17, 24, 39, 0.2) 100%);
   }
 
   .pp-collection-template .pp-collection-hero .pp-collection-hero__overlay > .pp-wrap {
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    gap: 12px;
+    justify-content: center;
+    gap: 8px;
     width: 100%;
     min-width: 0;
+  }
+
+  .shopify-section .pp-collection-template .pp-collection-hero .pp-breadcrumb {
+    margin: 0 !important;
+    padding: 0 !important;
   }
 
   .shopify-section .pp-collection-template .pp-collection-hero .pp-collection-title {
