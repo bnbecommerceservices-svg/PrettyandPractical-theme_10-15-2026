@@ -17,29 +17,40 @@ Freestanding coat racks and hat stands for hallways, entryways and bedrooms. Cho
 
 ## SEO content (custom.seo_content)
 
-### Freestanding coat racks for Australian homes
+Paste as rich text: ### lines are Heading 3, and the three links go to your own collections.
 
-A coat rack gives jackets, hats, scarves and bags one place to live, so they stay off chairs and floors. Every coat rack in this collection is freestanding. There is nothing to fix to the wall, which makes them a practical choice for renters and for anyone who likes to move furniture around.
+### Freestanding coat racks, coat stands and hat stands
 
-### Bamboo coat racks and hat stands
+A coat rack keeps jackets, hats, scarves and handbags in one easy-to-reach place, instead of on chairs and floors. Whether you call it a coat stand, hat stand or hall tree, the job is the same: tidy storage near the door. Every design in this collection is freestanding, so there is no drilling and no wall fixing. That suits rentals and apartments, and you can move the stand from the hallway to a bedroom or home office whenever you like.
 
-Our tree-style bamboo stand has branch hooks over three tiers and a compact 35 x 35 cm base. For shoes as well as coats, the 3-in-1 bamboo rack combines three hooks, a hanging bar and a two-tier shoe shelf in a frame 38.2 cm wide and 155 cm tall.
+### Which type of coat rack do you need?
 
-### Coat racks with shoe storage
+- **Tree coat stand:** branch-style hooks at several heights, for coats, hats, scarves and umbrellas in a small space.
+- **Hall stand with shoe rack:** hooks above and shelves below, for coats and shoes in one entryway unit.
+- **Double pole coat rack:** two hanging rails, for jackets and shirts on hangers as well as bags.
+- **Coat stand with shelves:** hooks plus small shelves, for outerwear and everyday items together.
 
-If shoes pile up by the front door, look at our hall stands with five shelves and eight hooks. Made from bamboo and MDF, they are 69.5 cm wide and only 25.5 cm deep. Each shelf holds up to 5 kg and each hook up to 2.5 kg.
+### Bamboo coat racks
 
-### Gold coat racks
+Bamboo brings a natural, warm look to a hallway or foyer. Our tree-style stand has three tiers of hooks on a 35 x 35 cm base. The 3-in-1 bamboo rack adds a two-tier shoe shelf and a hanging bar in a frame just 38.2 cm wide.
 
-For a more decorative entryway, choose a gold frame. The double pole rack has two hanging rails at different heights above a stone base. The slimmer nine hook stand has three storage shelves and an artificial marble base.
+### Entryway coat racks with shoe storage
 
-### How to choose a coat rack
+For a busy front door, a hall stand keeps coats and shoes together. Our five-tier stands are made from bamboo and MDF, with eight hooks for outerwear, hats and bags. They are 69.5 cm wide and only 25.5 cm deep, so they suit a narrow entryway. Each shelf holds up to 5 kg and each hook up to 2.5 kg.
 
-- Measure the floor space first. Bases here range from 31.7 cm square to 69.5 cm wide.
-- Check the height. Our racks stand from 155 cm to 184.5 cm tall.
-- Count what you hang every day, then compare hooks and rails.
-- Check the weight rating before hanging heavy coats or bags.
-- Decide whether you also need shelves for shoes.
+### Gold coat stands
+
+Gold metal adds a decorative touch to a modern entrance. The double pole rack has a stone base with space for shoes or a bag. The nine-hook stand has an artificial marble base, three shelves and the smallest footprint in the range at 31.7 x 31.7 cm.
+
+### How to choose the right size and strength
+
+Measure the floor space and leave room to walk past with coats hanging. Racks here stand from 155 cm to 184.5 cm tall, so compare that with your longest coat. Count what you hang every day, then check the hooks, rails and weight ratings before adding heavy winter coats or full bags.
+
+For better stability, place the stand on a flat, level floor, spread the weight evenly and keep heavier items low. Do not let children climb on it.
+
+### Complete your entryway
+
+Need more hanging space for clothes? See our [clothing racks](/collections/clothing-racks). To add display space above, browse our [wall shelves](/collections/wall-shelves). You will find more ideas in [home storage](/collections/home-storage-and-utilities).
 
 ## FAQ text (custom.faq_text)
 
