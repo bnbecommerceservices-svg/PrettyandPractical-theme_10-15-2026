@@ -1238,3 +1238,89 @@ cart-drawer-component > #jdgm-cart-drawer-widget {
     height: auto;
   }
 }
+
+/* Tablets and desktops: a compact summary, as on phones, so the products get
+   the room. The benefits row only shows when the screen is tall enough. */
+@media (min-width: 768px) {
+  .pp-cart-drawer__dialog .pp-cart-header {
+    min-height: 60px;
+    padding-block: 12px;
+  }
+
+  .pp-cart-drawer__dialog .pp-cart-body {
+    min-height: 0;
+  }
+
+  .pp-cart-drawer__dialog .pp-cart-footer {
+    padding: 14px 24px 16px;
+  }
+
+  .pp-cart-drawer__dialog .pp-totals {
+    gap: 4px;
+    margin-bottom: 12px;
+  }
+
+  /* Shipping and tax only ever say "At checkout": the note under the total covers them. */
+  .pp-cart-drawer__dialog .pp-total-row:has(.pp-value-pending),
+  .pp-cart-drawer__dialog .pp-totals-divider {
+    display: none;
+  }
+
+  /* Without a discount the subtotal equals the total, so show the total once. */
+  .pp-cart-drawer__dialog .pp-totals:not(:has(.pp-total-row--discount)) > .pp-total-row:first-child {
+    display: none;
+  }
+
+  .pp-cart-drawer__dialog .pp-grand-note {
+    margin: 0;
+    font-size: 12px;
+  }
+
+  .pp-cart-drawer__dialog .pp-cart-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px 8px;
+  }
+
+  .pp-cart-drawer__dialog .pp-checkout {
+    grid-column: 1 / -1;
+    height: 50px;
+  }
+
+  .pp-cart-drawer__dialog .pp-view-cart,
+  .pp-cart-drawer__dialog .pp-continue-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 36px;
+    margin: 4px 0 0;
+    padding: 0;
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  .pp-cart-drawer__dialog .pp-cart-shell .pp-trust {
+    gap: 8px;
+    margin-top: 8px;
+    padding-top: 10px;
+  }
+
+  .pp-cart-drawer__dialog .pp-cart-shell .pp-trust-item {
+    gap: 2px;
+    font-size: 11px;
+  }
+
+  .pp-cart-drawer__dialog .pp-cart-shell .pp-pay {
+    margin-top: 8px;
+  }
+
+  .pp-cart-drawer__dialog .pp-cart-shell .pp-pay-label {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) and (max-height: 799px) {
+  .pp-cart-drawer__dialog .pp-cart-shell .pp-trust {
+    display: none;
+  }
+}
