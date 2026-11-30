@@ -2610,15 +2610,24 @@ body.is-locked {
 /* ===== Collection redesign ===== */
 .pp-collection-hero {
   position: relative;
-  height: clamp(168px, 24vw, 320px);
-  min-height: 0;
-  max-height: none;
-  display: flex;
-  align-items: center;
+  display: grid;
   background: linear-gradient(135deg, #1f2937 0%, #374151 55%, #4b5563 100%);
   color: #fff;
   overflow: hidden;
   margin-bottom: 8px;
+}
+
+/* Fixed shape, so a 2400 x 600 banner shows in full: 4:1, and 2.5:1 on phones
+   (1200 x 480). A spacer sets it, so the banner still grows for long text. */
+.pp-collection-hero::before {
+  content: '';
+  grid-area: 1 / 1;
+  padding-bottom: 25%;
+}
+
+.pp-collection-hero > .pp-collection-hero__overlay {
+  grid-area: 1 / 1;
+  min-width: 0;
 }
 
 .pp-collection-template .pp-toolbar__count {
@@ -2696,10 +2705,8 @@ body.is-locked {
 
 @media (max-width: 768px) {
   /* Same size open or closed: the full text opens under the banner. */
-  .pp-collection-template .pp-collection-hero {
-    height: auto;
-    min-height: clamp(150px, 38vw, 240px);
-    align-items: stretch;
+  .pp-collection-template .pp-collection-hero::before {
+    padding-bottom: 40%;
   }
 
   /* Banners have the product on the right: crop the left side, where the text is. */
@@ -3020,13 +3027,8 @@ body.is-locked {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
   }
 
-  .pp-collection-hero {
-    height: clamp(150px, 38vw, 240px);
-    max-height: none;
-  }
-
   .pp-collection-hero__overlay {
-    padding: 16px 0;
+    padding: 12px 0;
   }
 }
 
