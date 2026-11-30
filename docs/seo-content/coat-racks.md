@@ -31,7 +31,7 @@ Freestanding stands rest on the floor and can be moved. Wall-mounted racks and p
 
 A stand has an upright, a base, and something to hang from. Branch hooks and pegs suit loops, hats, scarves and bag straps. A rail takes hangers, which helps jackets and shirts keep their shoulder shape. Tiers spread items over several heights so they do not bunch together, and shelves add room for shoes, baskets or gloves.
 
-The base does the balancing. A wider footprint, a triangular base or a dense material such as stone lowers the centre of gravity, while floor pads improve grip and protect the surface beneath.
+The base does the balancing. A wider footprint makes a stand harder to tip, and a dense base such as stone lowers its centre of gravity. Floor pads improve grip and protect the surface beneath.
 
 ### Bamboo, MDF, iron and stone
 
