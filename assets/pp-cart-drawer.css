@@ -1325,12 +1325,12 @@ cart-drawer-component > #jdgm-cart-drawer-widget {
   }
 }
 
-/* Tablets and desktops: at least 400px wide on screen, also where the page is
+/* Tablets and desktops: at least 360px wide on screen, also where the page is
    scaled down for laptops, with product names shown in full. */
 @media (min-width: 768px) {
   .pp-cart-drawer__dialog {
-    width: clamp(calc(400px / var(--pp-zoom, 1)), 28vw, 440px);
-    max-width: clamp(calc(400px / var(--pp-zoom, 1)), 28vw, 440px);
+    width: clamp(calc(360px / var(--pp-zoom, 1)), 28vw, 400px);
+    max-width: clamp(calc(360px / var(--pp-zoom, 1)), 28vw, 400px);
   }
 
   .pp-cart-drawer__dialog .pp-li-title {
