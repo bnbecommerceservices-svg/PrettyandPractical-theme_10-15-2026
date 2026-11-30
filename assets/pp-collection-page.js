@@ -9,9 +9,10 @@
   // after filtering swaps the section.
   document.addEventListener('click', (event) => {
     const toggle = event.target instanceof Element ? event.target.closest('[data-pp-intro-toggle]') : null;
-    const intro = toggle && toggle.closest('[data-pp-intro]');
-    if (!intro) return;
-    const isOpen = intro.classList.toggle('is-open');
+    const more = toggle && document.getElementById(toggle.getAttribute('aria-controls') || '');
+    if (!more) return;
+    const isOpen = more.hidden;
+    more.hidden = !isOpen;
     toggle.setAttribute('aria-expanded', String(isOpen));
     toggle.textContent = isOpen ? 'Read less' : 'Read more';
   });

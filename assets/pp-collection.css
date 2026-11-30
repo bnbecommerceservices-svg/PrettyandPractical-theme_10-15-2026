@@ -2689,13 +2689,13 @@ body.is-locked {
 }
 
 /* Desktop shows the shortened intro; "Read more" is for phones only. */
-.pp-collection-desc__full,
+.pp-collection-more,
 .pp-collection-intro__toggle {
   display: none;
 }
 
 @media (max-width: 768px) {
-  /* The banner keeps its size and only grows when the intro is opened. */
+  /* Same size open or closed: the full text opens under the banner. */
   .pp-collection-template .pp-collection-hero {
     height: auto;
     min-height: clamp(150px, 38vw, 240px);
@@ -2791,24 +2791,16 @@ body.is-locked {
     inset: -12px -8px;
   }
 
-  .pp-collection-intro.is-open {
+  .pp-collection-more:not([hidden]) {
     display: block;
+    padding: 12px 0 4px;
   }
 
-  .pp-collection-intro.is-open .pp-collection-desc {
-    white-space: normal;
-  }
-
-  .pp-collection-intro.is-open .pp-collection-desc__short {
-    display: none;
-  }
-
-  .pp-collection-intro.is-open .pp-collection-desc__full {
-    display: inline;
-  }
-
-  .pp-collection-intro.is-open .pp-collection-intro__toggle {
-    margin-top: 4px;
+  .pp-collection-more p {
+    margin: 0;
+    color: var(--pp-text-secondary);
+    font-size: 14px;
+    line-height: 1.5;
   }
 }
 

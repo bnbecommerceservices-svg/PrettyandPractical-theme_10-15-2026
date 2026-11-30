@@ -202,13 +202,10 @@
         <p class="pp-collection-hero__label">{{ banner_label | escape }}</p>
         <h1 id="collection-title" class="pp-collection-title">{{ banner_title | escape }}</h1>
         {% if banner_blurb != blank %}
-          {%- comment -%} Phones show one line with a "Read more" button (pp-collection-page.js). {%- endcomment -%}
-          <div class="pp-collection-intro" data-pp-intro>
-            <p class="pp-collection-desc" id="ppCollectionIntro">
-              <span class="pp-collection-desc__short">{{ banner_blurb | escape }}</span>
-              <span class="pp-collection-desc__full">{{ banner_full | escape }}</span>
-            </p>
-            <button type="button" class="pp-collection-intro__toggle" data-pp-intro-toggle aria-expanded="false" aria-controls="ppCollectionIntro">Read more</button>
+          {%- comment -%} Phones show one line; "Read more" opens the full text under the banner (pp-collection-page.js). {%- endcomment -%}
+          <div class="pp-collection-intro">
+            <p class="pp-collection-desc">{{ banner_blurb | escape }}</p>
+            <button type="button" class="pp-collection-intro__toggle" data-pp-intro-toggle aria-expanded="false" aria-controls="ppCollectionMore">Read more</button>
           </div>
         {% endif %}
         {% if banner_count > 0 %}
@@ -218,6 +215,14 @@
     </div>
   </div>
 </section>
+
+{% if banner_full != blank %}
+  <div class="pp-collection-more" id="ppCollectionMore" hidden>
+    <div class="pp-wrap">
+      <p>{{ banner_full | escape }}</p>
+    </div>
+  </div>
+{% endif %}
 
 <script type="application/ld+json">
   {
