@@ -2617,12 +2617,12 @@ body.is-locked {
   margin-bottom: 8px;
 }
 
-/* Slim banner: 6:1 up to 320px tall, and 2.5:1 on phones (1200 x 480). A spacer
-   sets the shape, so the banner still grows for long text. */
+/* Fixed shape, so a 2400 x 600 banner shows in full: 4:1, and 2.5:1 on phones
+   (1200 x 480). A spacer sets it, so the banner still grows for long text. */
 .pp-collection-hero::before {
   content: '';
   grid-area: 1 / 1;
-  padding-bottom: min(16.667%, 320px);
+  padding-bottom: 25%;
 }
 
 .pp-collection-hero > .pp-collection-hero__overlay {
@@ -2667,36 +2667,6 @@ body.is-locked {
   align-items: center;
   padding: 22px 0;
   background: linear-gradient(90deg, rgba(17, 24, 39, 0.78) 0%, rgba(17, 24, 39, 0.42) 46%, rgba(17, 24, 39, 0.12) 100%);
-}
-
-.pp-collection-hero__backdrop {
-  display: none;
-}
-
-/* A collection's own desktop banner (2400 x 600) is never cropped: it sits whole
-   on the right and fades into a blurred copy of itself behind the text. */
-@media (min-width: 769px) {
-  .pp-collection-hero--full .pp-collection-hero__backdrop {
-    position: absolute;
-    inset: -24px;
-    display: block;
-    width: calc(100% + 48px);
-    height: calc(100% + 48px);
-    max-width: none;
-    object-fit: cover;
-    object-position: 0 50%;
-    filter: blur(18px);
-  }
-
-  .pp-collection-hero--full .pp-collection-hero__img {
-    position: absolute;
-    inset: 0 0 0 auto;
-    width: auto;
-    max-width: 100%;
-    height: 100%;
-    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 22%);
-    mask-image: linear-gradient(90deg, transparent 0, #000 22%);
-  }
 }
 
 .pp-collection-hero--plain .pp-collection-hero__overlay {
