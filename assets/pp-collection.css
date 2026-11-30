@@ -2735,6 +2735,34 @@ body.is-locked {
   .shopify-section .pp-collection-template .pp-collection-hero .pp-breadcrumb {
     margin: 0 !important;
     padding: 0 !important;
+    min-width: 0;
+  }
+
+  /* One line: names that don't fit end in "...". The current page shortens
+     first, as the title below repeats it; "Home" is never shortened. */
+  .shopify-section .pp-collection-template .pp-collection-hero .pp-breadcrumb a,
+  .shopify-section .pp-collection-template .pp-collection-hero .pp-breadcrumb .pp-breadcrumb__current {
+    display: block !important;
+    flex: 0 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+
+  .shopify-section .pp-collection-template .pp-collection-hero .pp-breadcrumb a {
+    padding: 12px 0 !important;
+    margin: -12px 0 !important;
+    min-height: 0 !important;
+  }
+
+  .shopify-section .pp-collection-template .pp-collection-hero .pp-breadcrumb a:first-child {
+    flex-shrink: 0;
+  }
+
+  .shopify-section .pp-collection-template .pp-collection-hero .pp-breadcrumb .pp-breadcrumb__current {
+    flex-shrink: 100000;
+    min-width: 72px;
   }
 
   .shopify-section .pp-collection-template .pp-collection-hero .pp-collection-title {
