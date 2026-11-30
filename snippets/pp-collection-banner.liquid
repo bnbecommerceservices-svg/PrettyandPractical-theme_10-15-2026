@@ -91,6 +91,10 @@
   # the mobile banner, or the desktop one when it isn't set.
   assign banner_mobile = collection.metafields.custom.banner_mobile.value
   assign banner_img = collection.metafields.custom.banner_desktop.value
+  assign banner_is_full = false
+  if banner_img != blank
+    assign banner_is_full = true
+  endif
   if banner_img == blank
     assign banner_img = collection.image
   endif
@@ -151,8 +155,12 @@
   endif
 %}
 
-<section class="pp-collection-hero{{ banner_extra_class }}" aria-labelledby="collection-title" data-collection-banner="{{ banner_handle | escape }}" style="--pp-banner-height: {{ banner_h }}px;">
+<section class="pp-collection-hero{{ banner_extra_class }}{% if banner_is_full %} pp-collection-hero--full{% endif %}" aria-labelledby="collection-title" data-collection-banner="{{ banner_handle | escape }}" style="--pp-banner-height: {{ banner_h }}px;">
   <div class="pp-collection-hero__media" aria-hidden="true">
+    {% if banner_is_full %}
+      {%- comment -%} Blurred copy behind the text: the banner itself shows whole, on the right. {%- endcomment -%}
+      <img class="pp-collection-hero__backdrop" src="{{ banner_img | image_url: width: 120 }}" alt="" width="120" height="30" loading="eager">
+    {% endif %}
     <picture>
     {% if banner_mobile != blank %}
       <source
