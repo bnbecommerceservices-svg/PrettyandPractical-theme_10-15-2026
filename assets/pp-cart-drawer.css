@@ -1222,3 +1222,19 @@ cart-drawer-component > #jdgm-cart-drawer-widget {
     height: 20px;
   }
 }
+
+/* Tablets and desktops: the payment logos always share one line. */
+@media (min-width: 768px) {
+  .pp-cart-drawer__dialog .pp-cart-shell .pp-pay-marks {
+    display: grid;
+    grid-template-columns: repeat(8, minmax(0, 38px));
+    gap: 5px;
+  }
+
+  .pp-cart-drawer__dialog .pp-cart-shell .pp-pay-mark,
+  .pp-cart-drawer__dialog .pp-cart-shell .pp-pay-mark svg,
+  .pp-cart-drawer__dialog .pp-cart-shell .pp-pay-mark .icon-svg {
+    width: 100%;
+    height: auto;
+  }
+}
