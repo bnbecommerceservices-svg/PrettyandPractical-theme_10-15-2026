@@ -2702,12 +2702,27 @@ body.is-locked {
     align-items: stretch;
   }
 
+  /* Banners have the product on the right: crop the left side, where the text is. */
+  .pp-collection-template .pp-collection-hero .pp-collection-hero__img {
+    object-position: 100% 50%;
+  }
+
+  .pp-collection-template .pp-collection-hero--pets .pp-collection-hero__img {
+    object-position: 100% 40%;
+  }
+
+  .pp-collection-template .pp-collection-hero--plants .pp-collection-hero__img {
+    object-position: 100% 65%;
+  }
+
   /* Breadcrumb at the top, title and text at the bottom, the image between. */
   .pp-collection-template .pp-collection-hero .pp-collection-hero__overlay {
     height: auto;
     align-items: stretch;
     padding: 12px 0 14px;
-    background: linear-gradient(180deg, rgba(17, 24, 39, 0.5) 0%, rgba(17, 24, 39, 0.2) 32%, rgba(17, 24, 39, 0.82) 100%);
+    background:
+      linear-gradient(90deg, rgba(17, 24, 39, 0.45) 0%, rgba(17, 24, 39, 0) 60%),
+      linear-gradient(180deg, rgba(17, 24, 39, 0.4) 0%, rgba(17, 24, 39, 0.1) 40%, rgba(17, 24, 39, 0.78) 100%);
   }
 
   .pp-collection-template .pp-collection-hero .pp-collection-hero__overlay > .pp-wrap {
