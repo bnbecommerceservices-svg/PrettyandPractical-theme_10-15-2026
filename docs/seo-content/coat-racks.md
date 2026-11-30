@@ -5,11 +5,11 @@ Update it when products are added or removed.
 
 ## Page title (Search engine listing)
 
-Coat Racks | Freestanding Coat & Hat Stands
+Freestanding Coat Racks Australia | No Drill
 
 ## Meta description (Search engine listing)
 
-Shop freestanding coat racks and hat stands in bamboo and gold, with shoe shelves or marble-look bases. No drilling. We deliver Australia-wide.
+Shop freestanding bamboo and gold coat racks, hat stands and hall stands with shoe storage. No drilling needed. Free delivery to most of Australia.
 
 ## Description (banner)
 
