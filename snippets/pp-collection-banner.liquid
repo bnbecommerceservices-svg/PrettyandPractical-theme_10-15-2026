@@ -84,8 +84,15 @@
       endif
   endcase
 
-  if use_curated == false
-    assign banner_img = collection.image | default: collection.featured_image
+  # The collection's own image, then the fallback banner picked in the theme
+  # editor, then the first product's photo (pet and plant collections use their
+  # stock photo instead).
+  assign banner_img = collection.image
+  if banner_img == blank
+    assign banner_img = fallback_banner
+  endif
+  if banner_img == blank and use_curated == false
+    assign banner_img = collection.featured_image
   endif
 
   # Department (and, for a third-level collection, the sub-category) this collection
