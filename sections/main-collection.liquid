@@ -346,6 +346,36 @@
       </div>
     </main>
   </div>
+  {%- comment -%} CollectionPage data for search engines. Filtered views point to the main page, so they skip it. {%- endcomment -%}
+  {%- if total_active_values == 0 and collection.products.size > 0 -%}
+    {%- liquid
+      assign schema_url = request.origin | append: collection.url
+      if paginate.current_page > 1
+        assign schema_url = schema_url | append: '?page=' | append: paginate.current_page
+      endif
+      assign schema_description = collection.description | strip_html | strip | truncatewords: 60
+    -%}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": {{ collection.title | json }},
+        "url": {{ schema_url | json }},
+        {%- if schema_description != blank %}
+        "description": {{ schema_description | json }},
+        {%- endif %}
+        "mainEntity": {
+          "@type": "ItemList",
+          "numberOfItems": {{ collection.products.size }},
+          "itemListElement": [
+            {%- for product in collection.products -%}
+              {"@type": "ListItem", "position": {{ paginate.current_offset | plus: forloop.index }}, "name": {{ product.title | json }}, "url": {{ request.origin | append: product.url | json }}}{%- unless forloop.last -%},{%- endunless -%}
+            {%- endfor -%}
+          ]
+        }
+      }
+    </script>
+  {%- endif -%}
 {% endpaginate %}
 
 {% schema %}
