@@ -2684,6 +2684,93 @@ body.is-locked {
   line-height: 1.4;
 }
 
+/* Desktop shows the shortened intro; "Read more" is for phones only. */
+.pp-collection-desc__full,
+.pp-collection-intro__toggle {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  /* The banner keeps its size and only grows when the intro is opened. */
+  .pp-collection-template .pp-collection-hero {
+    height: auto;
+    min-height: clamp(150px, 38vw, 240px);
+    align-items: stretch;
+  }
+
+  .pp-collection-hero .pp-collection-hero__overlay {
+    height: auto;
+  }
+
+  .pp-collection-hero .pp-collection-hero__overlay > .pp-wrap {
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* The breadcrumb and title already say where the shopper is. */
+  .pp-collection-hero .pp-collection-hero__label {
+    display: none;
+  }
+
+  .pp-collection-intro {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+  }
+
+  .pp-collection-intro .pp-collection-desc {
+    flex: 0 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+
+  .pp-collection-intro__toggle {
+    position: relative;
+    display: block;
+    flex: none;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #fff;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+  }
+
+  /* Larger tap area than the text itself. */
+  .pp-collection-intro__toggle::after {
+    content: '';
+    position: absolute;
+    inset: -12px -8px;
+  }
+
+  .pp-collection-intro.is-open {
+    display: block;
+  }
+
+  .pp-collection-intro.is-open .pp-collection-desc {
+    white-space: normal;
+  }
+
+  .pp-collection-intro.is-open .pp-collection-desc__short {
+    display: none;
+  }
+
+  .pp-collection-intro.is-open .pp-collection-desc__full {
+    display: inline;
+  }
+
+  .pp-collection-intro.is-open .pp-collection-intro__toggle {
+    margin-top: 4px;
+  }
+}
+
 .pp-collection-hero__count {
   margin: 8px 0 0;
   color: rgba(255, 255, 255, 0.78);
@@ -2722,13 +2809,6 @@ body.is-locked {
   background: var(--pp-primary-dark);
   color: #fff;
   transform: translateY(-1px);
-}
-
-.pp-collection-hero--pets,
-.pp-collection-hero--plants {
-  height: clamp(220px, 34vw, 460px);
-  min-height: 0;
-  max-height: none;
 }
 
 .pp-collection-hero--pets .pp-collection-hero__img {
@@ -2878,13 +2958,6 @@ body.is-locked {
 
   .pp-collection-hero {
     height: clamp(150px, 38vw, 240px);
-    max-height: none;
-  }
-
-  .pp-collection-hero--pets,
-  .pp-collection-hero--plants {
-    height: clamp(190px, 52vw, 320px);
-    min-height: 0;
     max-height: none;
   }
 

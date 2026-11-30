@@ -4,6 +4,17 @@
   // API) and swap it in; if that fails the browser just loads the URL.
   const ROOT_SELECTOR = '.pp-collection-template';
   const mediaQuery = window.matchMedia('(max-width: 880px)');
+
+  // "Read more" in the banner on phones. On the document, so it keeps working
+  // after filtering swaps the section.
+  document.addEventListener('click', (event) => {
+    const toggle = event.target instanceof Element ? event.target.closest('[data-pp-intro-toggle]') : null;
+    const intro = toggle && toggle.closest('[data-pp-intro]');
+    if (!intro) return;
+    const isOpen = intro.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', String(isOpen));
+    toggle.textContent = isOpen ? 'Read less' : 'Read more';
+  });
   let activeRequest = null;
 
   // The filters sit in a plain container rather than a <form>: product cards
