@@ -4187,9 +4187,3 @@ body.is-locked {
 .pp-collection-template .pp-collection-faq__a p:last-child {
   margin-bottom: 0;
 }
-
-.pp-collection-template .pp-collection-faq__a a {
-  color: var(--pp-primary-dark);
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
