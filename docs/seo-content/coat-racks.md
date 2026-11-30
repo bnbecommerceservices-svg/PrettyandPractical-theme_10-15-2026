@@ -29,7 +29,7 @@ The main types of coat rack are freestanding stands, hall stands with shoe stora
 - **Double pole rack:** two rails take clothes hangers, so jackets and shirts keep their shape. Ours has a gold frame and a stone base.
 - **Hallway tree with bench:** a seat makes it easier to put shoes on, but the unit needs more depth. We don't currently stock one.
 - **Wall-mounted rack:** a fixed rail leaves the floor clear, which suits very narrow halls, but it needs drilling. Not part of this range.
-- **Over-door hooks:** a bracket hangs over the door for light items, with no tools needed. It can affect how the door closes. Not part of this range.
+- **Over-door hooks:** a bracket hangs over the door for light items, with no tools needed. Not part of this range.
 
 #### Choosing the Right Material and Finish
 
@@ -48,7 +48,7 @@ The right size coat rack fits the floor with coats hanging, leaves the door and 
 
 **Narrow hallways:** depth matters more than width. In a hall one metre wide, our 25.5 cm deep hall stand leaves about 74 cm before coats are added, and coats hang wider than the base. Tape the footprint on the floor and walk past it before you buy.
 
-**Entryways:** a corner position protects the walkway and lets the front door open fully. Corner space favours a square base, such as our 31.7 cm or 35 cm stands.
+**Entryways:** a corner position protects the walkway and lets the front door open fully.
 
 **Hanging space:** an adult clothes hanger is roughly 40 to 45 cm wide, so allow that much clearance around a rail.
 
@@ -60,11 +60,11 @@ The right size coat rack fits the floor with coats hanging, leaves the door and 
 
 Freestanding coat racks are the most rental-friendly type because they need no drilling, while wall-mounted racks need fixings matched to plasterboard or brick.
 
-**No-drill freestanding stands** leave the wall untouched, so they suit renters and can move house with you. All of ours need assembly, and instructions are included. Build on a soft surface, tighten every joint, then stand the rack on a level floor and share the load around all sides. Keep children from climbing on it.
+**No-drill freestanding stands** leave the wall untouched, so they suit renters and can move house with you. All of ours need assembly, and instructions are included. Build on a soft surface, tighten every joint, then stand the rack on a level floor and share the load around all sides.
 
 **Wall mounting on plasterboard** is strongest when screws go into timber studs, commonly 450 or 600 mm apart. Where there is no stud, use hollow-wall anchors rated above your total load.
 
-**Wall mounting on brick** needs a masonry bit and masonry anchors. Drill into solid brick where you can, as mortar can crumble.
+**Wall mounting on brick** needs a masonry bit and masonry anchors.
 
 Check for cables and pipes before drilling anywhere. Renters should read the lease and get written permission first, because rules differ between states and territories.
 
@@ -75,7 +75,6 @@ In our range, the gold nine-hook stand is best for small floor areas, and the fi
 - **Smallest floor area:** gold nine-hook stand, 31.7 x 31.7 cm.
 - **Shoes and coats together:** five-tier hall stand, with five shelves and eight hooks.
 - **Compact all-rounder:** 3-in-1 bamboo rack, 38.2 x 30 x 155 cm.
-- **Lightest to move:** bamboo tree stand, about 2.8 kg.
 - **Clothes on hangers:** double pole gold rack, 171 cm tall.
 
 For a full rail, compare our [clothing racks](/collections/clothing-racks). For display space above, see our [wall shelves](/collections/wall-shelves).
